@@ -8,11 +8,10 @@ Aplicación web desarrollada para la asignatura **Fundamentos de Desarrollo Web*
 ## Sitios publicados
 
 - GitHub Pages: https://ayelol56.github.io/tp-claverol-mariana/
-- Vercel / Netlify: (se completa más adelante)
-
+- Vercel: https://tp-claverol-mariana.vercel.app
 ## Captura
 
-(img/captura2.png)
+![Captura de la aplicación](img/captura2.png)
 
 ## Funcionalidades
 
