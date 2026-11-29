@@ -28,3 +28,28 @@ Aplicación web desarrollada para la asignatura **Fundamentos de Desarrollo Web*
 - Fetch API
 - localStorage
 - API de Rick and Morty
+
+
+## Estructura del proyecto
+
+```
+tp-claverol-mariana/
+├── index.html        # Página principal
+├── README.md         # Documentación técnica
+├── .gitignore        # Archivos excluidos del repositorio
+├── css/              # Estilos de la aplicación
+├── js/               # Lógica: consumo de la API y manejo del DOM
+└── img/              # Imágenes del proyecto
+```
+
+## Cómo ejecutarlo localmente
+
+1. Clonar el repositorio:
+   ```
+   git clone https://github.com/ayelol56/tp-claverol-mariana.git
+   ```
+2. Abrir `index.html` en el navegador (o con Live Server).
+
+## Despliegue
+
+La aplicación se publica desde la rama `main` en GitHub Pages y en Vercel/Netlify. Ambas plataformas están conectadas al repositorio, por lo que cada `git push` a `main` actualiza los sitios automáticamente.
