@@ -12,7 +12,7 @@ Aplicación web desarrollada para la asignatura **Fundamentos de Desarrollo Web*
 
 ## Captura
 
-(img/captura.png)
+(img/captura2.png)
 
 ## Funcionalidades
 
